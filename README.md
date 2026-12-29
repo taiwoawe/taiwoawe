@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="profile-banner.png"
+       alt="Taiwo Awe - Computational Geophysics and Machine Learning"
+       width="100%">
+</p>
+
 # Hi, I'm Taiwo Awe 👋
 
 ### Computational Geophysics | Machine Learning & AI | Scientific Python
@@ -16,24 +22,28 @@ My interests lie at the intersection of **geophysics, computational science, mac
 - Electrical and Electromagnetic Methods
 - Scientific Computing and Data-Driven Interpretation
 
-### 💻 Technical Skills
+### 🛠️ Technical Stack
 
-**Programming**
-- Python
+**Programming Language**
 
-**Scientific Computing and Data Analysis**
-- NumPy
-- Pandas
-- Matplotlib
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**Machine Learning and AI**
-- Scikit-learn
-- Deep Learning
+**Scientific Computing**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+
+**Machine Learning & AI**
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 **Development Tools**
-- Jupyter Notebook
-- Visual Studio Code
-- Git and GitHub
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🚀 Current Research Direction
 
@@ -57,6 +67,24 @@ I am interested in connecting with researchers, geophysicists, data scientists a
 - AI and Machine Learning for Earth Sciences
 - Scientific Computing
 - Geophysical Exploration and Interpretation
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=taiwoawe&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Statistics"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=taiwoawe&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Programming Languages"
+  />
+</p>
 
 ### 📫 Connect With Me
 
